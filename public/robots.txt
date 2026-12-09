@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# After you publish, add your sitemap here, for example:
+# Sitemap: https://your-domain.com/sitemap.xml
